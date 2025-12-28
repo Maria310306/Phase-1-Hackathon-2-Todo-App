@@ -1,0 +1,2 @@
+# Python 3.8+
+# No additional dependencies required - using standard library only

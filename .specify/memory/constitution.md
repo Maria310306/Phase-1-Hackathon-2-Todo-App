@@ -1,55 +1,77 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT:
+Version change: N/A (initial creation) → 1.0.0
+Modified principles: N/A
+Added sections: All principles and sections (initial constitution)
+Removed sections: N/A
+Templates requiring updates: N/A (initial creation)
+Follow-up TODOs: None
+-->
+
+# Todo App Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Pure Python Console Application
+The application must be built exclusively using Python with no external frameworks. The interface will be console/terminal-based with no web components or UI frameworks. This ensures simplicity and focus on core functionality.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. In-Memory Storage Only
+The application will use in-memory storage exclusively, with no database integration. This keeps the implementation simple and focused on core task management features without the complexity of persistence layers.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Spec-First Development
+All features must be defined in detailed specifications before any implementation begins. No coding is allowed until specifications are complete and approved. This ensures clear requirements and prevents scope creep.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Core Task Management Features
+The application must implement five mandatory features: (1) Add Task, (2) Delete Task, (3) Update Task, (4) View Task List, (5) Mark Task Complete/Toggle Complete Status. These form the foundation of the application.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Test-Driven Development (NON-NEGOTIABLE)
+TDD is mandatory: Tests written → Specifications approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced. Quality is ensured through comprehensive testing.
 
-### [PRINCIPLE_6_NAME]
+### VI. Minimalist Design
+Start simple and follow YAGNI (You Aren't Gonna Need It) principles. No unnecessary features, dependencies, or complexity. Focus on core functionality first before considering enhancements.
 
+## Development Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Technology Stack
+Platform: Python only
+Interface: Console/Terminal based only
+Storage: In-Memory only (no database)
+No UI frameworks
+No web components
+No database integration
+No AI shortcuts
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Feature Scope (Phase I)
+Mandatory features:
+1. Add Task
+2. Delete Task
+3. Update Task
+4. View Task List
+5. Mark Task Complete / Toggle Complete Status
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Spec-Driven Process
+The development must follow this strict order:
+1. Constitution (this document)
+2. Specification (/sp.spec)
+3. Planning (/sp.plan)
+4. Task Breakdown (/sp.task)
+5. Implementation (/sp.implement)
+6. Validation & Refinement
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+No steps may be skipped. Implementation is not allowed before specification approval.
+
+### Code Policy
+No manual code writing by developer. All code must come from refined specifications. If code fails, revise SPEC not code. This ensures alignment between requirements and implementation.
+
+### Acceptance Standards
+Everything must be clear, measurable, testable. No ambiguity allowed. Features must have clear acceptance criteria defined in specifications before implementation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. All team members must comply with these principles and constraints. Any amendments to this constitution require explicit documentation, approval, and migration planning.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All implementations must verify compliance with this constitution. Complexity must be justified against these principles.
+
+**Version**: 1.0.0 | **Ratified**: 2025-12-25 | **Last Amended**: 2025-12-25
